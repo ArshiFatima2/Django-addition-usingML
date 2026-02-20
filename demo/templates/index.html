@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="/validate" method="post">
+        {%csrf_token%}
+        <h1>welcome to demo aplication</h1><br>
+        <h2>Here you can ask the website to add two numbers</h2>
+        Enter number<input type="text" name="num1">
+        Enter number<input type="text" name="num2">
+        <button type="submit">add</button>
+        the answer is{{res}}
+    </form>
+</body>
+
+</html>
